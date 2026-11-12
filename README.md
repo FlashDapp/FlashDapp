@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Simple apps for TV and phone</b> · <b>Простые приложения для ТВ и телефона</b></p>
+<p align="center"><b>Simple apps for TV and phone</b></p>
 
 <p align="center">
   <a href="https://flashdapp.app">flashdapp.app</a> ·
@@ -25,17 +25,6 @@
 | 🛍️ **FlashStore** | A store of checked apps for TV. *In development.* |
 
 Downloads and install guides: **[flashdapp.app](https://flashdapp.app)**. Every file we publish is signed with our own key and listed with its checksum.
-
-## Наши приложения
-
-| Приложение | Что это |
-|---|---|
-| ⚡ **FlashBoost** | Ускоритель YouTube для Android TV и телефона. Одна кнопка - видео запускаются сразу и не тормозят. Блокирует рекламу, лёгкий (около 1 МБ). |
-| 📺 **FlashTV+** | Лёгкий и быстрый главный экран для Android TV: ваши приложения, виджеты, обои, таймер сна, кнопки пульта. Без рекламы и слежки. |
-| 🎬 **FlashMedia** | Галерея и плеер для ТВ, с простой отправкой фото и видео с телефона. *В разработке.* |
-| 🛍️ **FlashStore** | Магазин проверенных приложений для ТВ. *В разработке.* |
-
-Скачать и почитать, как установить: **[flashdapp.app](https://flashdapp.app)**. Каждый наш файл подписан нашим ключом, рядом указана контрольная сумма.
 
 ## Contact
 
