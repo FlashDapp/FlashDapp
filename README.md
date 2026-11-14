@@ -21,9 +21,9 @@
 
 | App | What it is |
 |---|---|
-| ⚡ **FlashBoost** | YouTube booster for Android TV and phones. One button - videos start at once and do not stall. Blocks ads, light (about 1 MB). |
+| ⚡ **[FlashBoost](https://github.com/FlashDapp/FlashBoost)** | YouTube booster for Android TV and phones. One button - videos start at once and do not stall. Blocks ads, light (about 1 MB). |
 
-Download and install guide: **[flashdapp.app](https://flashdapp.app)**. Every file we publish is signed with our own key and listed with its checksum.
+Download: **[flashdapp.app/flashboost](https://flashdapp.app/flashboost)** or **[GitHub releases](https://github.com/FlashDapp/FlashBoost/releases/latest)**. Every file we publish is signed with our own key and listed with its checksum.
 
 **Coming soon**
 
