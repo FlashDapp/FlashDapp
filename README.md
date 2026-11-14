@@ -29,7 +29,7 @@ Download and install guide: **[flashdapp.app](https://flashdapp.app)**. Every fi
 
 | App | What it is |
 |---|---|
-| 📺 **FlashTV+** | A light, fast home screen for Android TV: your apps, widgets, wallpapers, sleep timer, remote buttons. No ads, no tracking. |
+| 📺 **FlashHomeTV** | A light, fast home screen for Android TV: your apps, widgets, wallpapers, sleep timer, remote buttons. No ads, no tracking. |
 | ⌨️ **FlashKey** | A light, good-looking keyboard for Android TV, made for the remote. |
 | 🎬 **FlashMedia** | Gallery and player for TV, with easy sending of photos and videos from a phone. |
 | 🛍️ **FlashStore** | A store of checked apps for TV. |
