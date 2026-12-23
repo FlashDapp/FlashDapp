@@ -23,8 +23,9 @@
 |---|---|
 | ⚡ **[FlashBoost](https://github.com/FlashDapp/FlashBoost)** | YouTube booster for Android TV and phones. One button - videos start at once and do not stall. Blocks ads, light (about 1 MB). |
 | ⌨️ **[FlashKey](https://github.com/FlashDapp/FlashKey)** | A keyboard for Android TV and phones, made for the remote: typing on the TV from a phone, 12 languages, your own themes. |
+| 📹 **[FlashCam](https://github.com/FlashDapp/FlashCam)** | Your security cameras on Android TV and phones: up to 16 at once, groups, archive, photos and recording. Works with most IP cameras. |
 
-Download from **[flashdapp.app](https://flashdapp.app)** or from GitHub releases: **[FlashBoost](https://github.com/FlashDapp/FlashBoost/releases/latest)**, **[FlashKey](https://github.com/FlashDapp/FlashKey/releases/latest)**. Every file we publish is signed with our own key and listed with its checksum.
+Download from **[flashdapp.app](https://flashdapp.app)** or from GitHub releases: **[FlashBoost](https://github.com/FlashDapp/FlashBoost/releases/latest)**, **[FlashKey](https://github.com/FlashDapp/FlashKey/releases/latest)**, **[FlashCam](https://github.com/FlashDapp/FlashCam/releases/latest)**. Every file we publish is signed with our own key and listed with its checksum.
 
 **Coming soon**
 
